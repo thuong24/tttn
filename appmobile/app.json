@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Shopzy",
+    "slug": "Shopzy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.shopzy.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.shopzy.app"
+    },
+    "scheme": "shopzy",
+    "platforms": ["ios", "android"],
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "extra": {
+      "geminiApiKey": "AIzaSyAMuS2XVQQf96wDLCMUlD1_MBmkomxIFuE"
+    }
+  }
+}
